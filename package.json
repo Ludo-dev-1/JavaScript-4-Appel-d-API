@@ -1,0 +1,22 @@
+{
+  "name": "javascript-4-appel-d'api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "getCharacters.js",
+  "scripts": {
+    "dev": "node getCharacters.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ludo-dev-1/JavaScript-4-Appel-d-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ludo-dev-1/JavaScript-4-Appel-d-API/issues"
+  },
+  "homepage": "https://github.com/Ludo-dev-1/JavaScript-4-Appel-d-API#readme"
+}
